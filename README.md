@@ -1,12 +1,12 @@
 <div align="center">
 
-# Hi, I'm ajanp 👋
+# Hi, I'm devransrt 👋
 
 **Systems, Desktop Tools & Game Developer**  
 *I build fast, lightweight, native software — from Rust OS kernels to 4K60 screen recorders and desktop launchers.*
 
-![GitHub followers](https://img.shields.io/github/followers/devransrtt-cell?style=for-the-badge&color=0969DA&logo=github)
-![GitHub stars](https://img.shields.io/github/stars/devransrtt-cell?style=for-the-badge&color=E3B341&logo=github)
+![GitHub followers](https://img.shields.io/github/followers/devransrt?style=for-the-badge&color=0969DA&logo=github)
+![GitHub stars](https://img.shields.io/github/stars/devransrt?style=for-the-badge&color=E3B341&logo=github)
 
 </div>
 
@@ -39,14 +39,14 @@
 
 ## 🚀 Featured Projects
 
-### [OBS-Lite](https://github.com/devransrtt-cell/OBS-Lite) — `C++` · `D3D11` · `Win32`
+### [OBS-Lite](https://github.com/devransrt/OBS-Lite) — `C++` · `D3D11` · `Win32`
 Lightweight, hardware-accelerated **4K60 screen recorder**, Studio Audio DSP & Virtual Camera in a **1.8 MB portable `.exe`**.  
-<a href="https://github.com/devransrtt-cell/OBS-Lite">
-  <img src="https://raw.githubusercontent.com/devransrtt-cell/OBS-Lite/main/screenshots/main_ui_dark.png" width="480" alt="OBS-Lite Dark UI Preview" />
+<a href="https://github.com/devransrt/OBS-Lite">
+  <img src="https://raw.githubusercontent.com/devransrt/OBS-Lite/main/screenshots/main_ui_dark.png" width="480" alt="OBS-Lite Dark UI Preview" />
 </a>
 
-### [Zeld-OS](https://github.com/devransrtt-cell/Zeld-OS) — `Rust` · `x86_64` · `UEFI`
+### [Zeld-OS](https://github.com/devransrt/Zeld-OS) — `Rust` · `x86_64` · `UEFI`
 Original, clean-room **x86_64 microkernel operating system** written in Rust with UEFI boot, capability IPC, FAT32/ZeldFS, networking, and a Windows 11-inspired desktop shell.
 
-### [Minecraft-Launcher](https://github.com/devransrtt-cell/Minecraft-Launcher) — `Python` · `PyQt6`
+### [Minecraft-Launcher](https://github.com/devransrt/Minecraft-Launcher) — `Python` · `PyQt6`
 Modern desktop Minecraft launcher UI with Java detection, directory management, and automated test suite *(source code only, no copyrighted game files)*.
