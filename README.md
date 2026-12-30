@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm devransrtt 👋
+# Hi, I'm ajanp 👋
 
 **Systems, Desktop Tools & Game Developer**  
 *I build fast, lightweight, native software — from Rust OS kernels to 4K60 screen recorders and desktop launchers.*
